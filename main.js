@@ -60,7 +60,7 @@ function sendFiles(paths) {
 function createWindow() {
   mainWindow = new BrowserWindow({
     width: 1360, height: 900, minWidth: 720, minHeight: 480,
-    title: "Dork",
+    title: "DORK",
     icon: path.join(ROOT, "build", process.platform === "win32" ? "icon.ico" : "icon.png"),
     backgroundColor: "#1f2329",
     webPreferences: {
@@ -257,11 +257,11 @@ ipcMain.handle("write-file", async (_e, p, data) => {
 ipcMain.handle("ask-locked", async (_e, { name, holder, code, locked }) => {
   const r = await dialog.showMessageBox(mainWindow, {
     type: "warning",
-    title: "Dork",
+    title: "DORK",
     buttons: ["Retry", "Save As…", "Cancel"], defaultId: 0, cancelId: 2, noLink: true,
     message: holder ? `“${name}” is open in ${holder}` : locked ? `“${name}” is in use by another program` : `“${name}” could not be saved`,
     detail: holder
-      ? `${holder} keeps the file locked, so Dork cannot write to it.\n\nClose the file in ${holder}, then click Retry — or save your changes as a new file.`
+      ? `${holder} keeps the file locked, so DORK cannot write to it.\n\nClose the file in ${holder}, then click Retry — or save your changes as a new file.`
       : locked
         ? "Windows reports the file as busy. This happens when another program has it open, or while OneDrive is syncing it.\n\nClose other programs using it and click Retry — or save your changes as a new file."
         : `Windows refused to write the file (${code}).\n\nYou can retry, or save your changes as a new file.`,

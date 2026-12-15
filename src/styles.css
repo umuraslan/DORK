@@ -74,7 +74,7 @@ select:focus, input:focus { border-color: var(--accent); }
 /* ============ Title bar / tabs ============ */
 #titlebar { display: flex; align-items: flex-end; gap: 4px; padding: 6px 8px 0; background: var(--bg); min-height: 40px; }
 .brand { display: flex; align-items: center; gap: 6px; padding: 0 10px 8px 4px; font-weight: 700; letter-spacing: .3px; }
-.brand .icon { color: var(--accent); width: 20px; height: 20px; }
+.brand .logo { width: 20px; height: 20px; display: block; }
 #tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; min-width: 0; }
 .tab {
   display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 6px 0 12px;
@@ -187,7 +187,7 @@ select:focus, input:focus { border-color: var(--accent); }
 /* Welcome */
 #welcome { position: absolute; inset: 0; display: grid; place-items: center; background: var(--bg); overflow: auto; }
 .welcome-card { width: min(460px, 90%); text-align: center; padding: 32px 0; }
-.welcome-card .hero { width: 64px; height: 64px; color: var(--accent); stroke-width: 1.2; }
+.welcome-card .hero { width: 76px; height: 76px; display: block; margin: 0 auto; filter: drop-shadow(0 6px 14px rgba(201, 53, 58, .28)); }
 .welcome-card h1 { margin: 8px 0 4px; font-size: 26px; letter-spacing: .3px; }
 .welcome-card p { margin: 0 0 22px; }
 .welcome-card button.primary { padding: 10px 20px; font-size: 14px; }

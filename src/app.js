@@ -135,7 +135,7 @@ class App {
       });
       return el;
     }));
-    document.title = this.active ? `${this.active.dirty ? "• " : ""}${this.active.name} — Dork` : "Dork";
+    document.title = this.active ? `${this.active.dirty ? "• " : ""}${this.active.name} — DORK` : "DORK";
   }
 
   onTabEvent(tab, type, detail) {

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dork</title>
+<title>DORK</title>
 <link rel="stylesheet" href="../node_modules/pdfjs-dist/web/pdf_viewer.css">
 <link rel="stylesheet" href="styles.css">
 <link rel="icon" href="icon.svg">
@@ -47,7 +47,6 @@
     <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v5h5"/></symbol>
     <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="19" cy="12" r="1.2" fill="currentColor"/></symbol>
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
-    <symbol id="i-logo" viewBox="0 0 24 24"><path d="M6 2.5h8.5l4.5 4.5v13a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 20V4a1.5 1.5 0 0 1 1-1.5z"/><path d="M9 9h6M9 12.5h6M9 16h3.5"/></symbol>
     <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6"/><path d="M18.4 2.6a2 2 0 0 1 2.9 2.9L12 14.8l-3.6.8.8-3.6z"/></symbol>
     <symbol id="i-textedit" viewBox="0 0 24 24"><path d="M4 7V5h10v2"/><path d="M9 5v13"/><path d="M7 18h4"/><path d="M15 12h5M17.5 9.5v9"/><path d="M16 9h3M16 19h3"/></symbol>
     <symbol id="i-textadd" viewBox="0 0 24 24"><path d="M4 7V5h11v2"/><path d="M9.5 5v14"/><path d="M7.5 19h4"/><path d="M18 13v6M15 16h6"/></symbol>
@@ -70,7 +69,7 @@
 </svg>
 
 <header id="titlebar">
-  <div class="brand"><svg class="icon"><use href="#i-logo"/></svg><span title="Document Organizer &amp; Reading Kit">Dork</span></div>
+  <div class="brand"><img class="logo" src="icon.svg" alt=""><span title="Document Organizer &amp; Reading Kit">DORK</span></div>
   <div id="tabs" role="tablist"></div>
   <button class="icon-btn small" id="btnNewTab" title="Open file (Ctrl+O)"><svg class="icon"><use href="#i-plus"/></svg></button>
 </header>
@@ -222,8 +221,8 @@
   <section id="viewerHost">
     <div id="welcome">
       <div class="welcome-card">
-        <svg class="icon hero"><use href="#i-logo"/></svg>
-        <h1>Dork</h1>
+        <img class="hero" src="icon.svg" alt="DORK">
+        <h1>DORK</h1>
         <p class="tagline"><b>D</b>ocument <b>O</b>rganizer &amp; <b>R</b>eading <b>K</b>it</p>
         <p class="muted">Open a document, or drop one anywhere in this window.</p>
         <button class="primary" data-cmd="open"><svg class="icon"><use href="#i-open"/></svg> Open a PDF</button>

@@ -1,0 +1,17 @@
+#!/usr/bin/env node
+// Stand-in for "wine", used only while building the Windows installer on Linux or WSL.
+// electron-builder runs the NSIS installer once through wine to obtain the uninstaller. Instead,
+// this extracts the uninstaller straight from the installer file, the same way electron-builder
+// does on macOS. Anything else is refused, so no real wine is ever needed.
+const path = require("path");
+const [installer] = process.argv.slice(2);
+if (!installer || !/\.exe$/i.test(installer)) {
+  console.error("wine stand-in: only used to extract the NSIS uninstaller during `npm run dist:win`");
+  process.exit(1);
+}
+const { UninstallerReader } = require(path.join(__dirname, "..", "..", "node_modules", "app-builder-lib", "out", "targets", "nsis", "nsisUtil.js"));
+const uninstaller = path.join(path.dirname(installer), `${path.basename(installer, "exe")}__uninstaller.exe`);
+UninstallerReader.exec(installer, uninstaller).then(
+  () => process.exit(0),
+  (e) => { console.error(`wine stand-in: ${e.message}`); process.exit(1); },
+);
